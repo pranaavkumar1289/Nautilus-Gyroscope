@@ -1,0 +1,1 @@
+export const W=960,H=600,GROUND=548;export const COLORS={ink:'#061522',deep:'#092638',cyan:'#65e6df',blue:'#1d6074',light:'#d7f7f3',amber:'#ffc477',red:'#ff5e68'};export const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));export const lerp=(a,b,t)=>a+(b-a)*t;export const rand=(a,b)=>a+Math.random()*(b-a);
