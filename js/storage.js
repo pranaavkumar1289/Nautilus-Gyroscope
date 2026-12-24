@@ -1,0 +1,1 @@
+const KEY='nautilus-gyro-best';export function loadBest(){try{return Number(localStorage.getItem(KEY)||0)}catch{return 0}}export function saveBest(v){try{localStorage.setItem(KEY,String(v))}catch{}}
