@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#061522"><meta name="description" content="Nautilus Gyroscope — a deep-sea precision platformer.">
+  <title>Nautilus Gyroscope</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="./"><span class="brand-mark">◉</span><span>NAUTILUS <b>GYROSCOPE</b></span></a><div class="top-meta"><span class="depth-dot"></span> ABYSSAL RESEARCH DIVISION</div></header>
+    <section class="game-wrap">
+      <div class="game-heading"><div><p class="eyebrow">DEEP TRENCH EXPEDITION / 07</p><h1>Stabilize the <em>abyss.</em></h1></div><div class="level-chip" id="level-name">LEVEL 01 · THE QUIET VENT</div></div>
+      <div class="canvas-frame"><canvas id="game" width="960" height="600" aria-label="Nautilus Gyroscope game area"></canvas><div class="overlay" id="overlay"><div class="panel"><p class="eyebrow" id="overlay-kicker">EXPEDITION BRIEFING</p><h2 id="overlay-title">The trench is moving.</h2><p id="overlay-copy">Precess the chamber-ballast rings to steady each platform. Reach the beacon before pressure hits redline.</p><button id="start-button">BEGIN DESCENT <span>→</span></button></div></div></div>
+      <div class="hud-strip"><div class="hud-stat"><span>DEPTH PRESSURE</span><div class="meter"><i id="pressure-fill"></i></div><b id="pressure-value">18%</b></div><div class="hud-stat"><span>GYRO STABILITY</span><div class="meter stability"><i id="stability-fill"></i></div><b id="stability-value">100%</b></div><div class="hud-stat"><span>VENT TIMER</span><b id="timer-value">00:00</b></div><div class="hud-stat stage"><span>STAGE</span><b id="stage-value">01 / 03</b></div></div>
+      <div class="below"><p id="status-text">Awaiting diver input.</p><div class="key-hints"><span><kbd>A</kbd><kbd>D</kbd> MOVE</span><span><kbd>SPACE</kbd> JUMP</span><span><kbd>Q</kbd><kbd>E</kbd> PRECESS</span><span><kbd>R</kbd> RESTART</span></div></div>
+    </section>
+    <footer>BUILT FOR THE UNCHARTED <span>●</span> KEEP THE NEEDLE OUT OF THE RED</footer>
+  </main><script type="module" src="js/main.js"></script>
+</body></html>
