@@ -1,0 +1,5 @@
+export const LEVELS=[
+{id:1,name:'THE QUIET VENT',pressure:18,drain:1.8,gradient:0,shock:0,nodes:[{x:300,y:390,angle:0},{x:650,y:310,angle:0}],platforms:[{x:90,y:470,w:210,node:0},{x:370,y:390,w:180,node:0},{x:650,y:310,w:190,node:1}],exit:{x:850,y:250},spawn:{x:125,y:420},hint:'Two chambers. Learn to counter-rotate the ballast rings.'},
+{id:2,name:'CRUSHING DESCENT',pressure:34,drain:1.25,gradient:1,shock:1,nodes:[{x:240,y:380,angle:0},{x:500,y:300,angle:0},{x:750,y:390,angle:0}],platforms:[{x:60,y:475,w:170,node:0},{x:300,y:390,w:160,node:0},{x:540,y:315,w:150,node:1},{x:770,y:400,w:150,node:2}],exit:{x:880,y:330},spawn:{x:100,y:425},hint:'Depth gradients are active. Keep moving; vent jolts arrive in waves.'},
+{id:3,name:'THE ABYSSAL HEART',pressure:48,drain:.95,gradient:1,shock:1.5,nodes:[{x:190,y:370,angle:0},{x:420,y:280,angle:0},{x:660,y:370,angle:0},{x:820,y:260,angle:0}],platforms:[{x:40,y:475,w:150,node:0},{x:250,y:385,w:145,node:0},{x:470,y:300,w:145,node:1},{x:690,y:390,w:145,node:2},{x:835,y:285,w:100,node:3}],exit:{x:900,y:215},spawn:{x:75,y:425},hint:'Four linked gyros. Master the precession cycle to escape the trench.'}
+];
