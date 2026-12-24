@@ -1,0 +1,1 @@
+export const rects=(a,b)=>a.x<b.x+b.w&&a.x+a.w>b.x&&a.y<b.y+b.h&&a.y+a.h>b.y;export const approach=(v,target,step)=>v<target?Math.min(v+step,target):Math.max(v-step,target);export const angleDiff=a=>Math.atan2(Math.sin(a),Math.cos(a));
